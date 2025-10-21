@@ -1,0 +1,91 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg
+*.egg-info/
+*.log
+*.sqlite3
+instance/
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === Flask specific ===
+# Flask instance folder (holds config/secrets)
+instance/
+
+# === Environment / Secrets ===
+.env
+.env.*
+*.json          # Prevent committing Google service account files
+credentials.json
+service-account.json
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# === Byte-compiled / cache ===
+__pycache__/
+*$py.class
+
+# === Distribution / packaging ===
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.manifest
+*.spec
+pip-wheel-metadata/
+share/python-wheels/
+
+# === Testing / coverage ===
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+cover/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints
+
+# === MyPy / Type checking ===
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# === Logs ===
+*.log
+
+# === OS files ===
+Thumbs.db
+.DS_Store
+
+# === Docker ===
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
